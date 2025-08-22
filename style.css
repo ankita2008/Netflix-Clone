@@ -192,27 +192,22 @@
 
 /* Question-answer */
 
+.accordion-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
 .questions-heading1{
     padding-left: 100px;
     font-size: 32px;
     padding-top: 50px;
 }
-.question1{
-    /* margin: 10px 150px; */
-    margin-left: 150px;
-    margin-top: 10px;
-    display: flex;
-    /* column-gap: 150px; */
-    /* row-gap: 10px; */
-    justify-content: space-between;
-    background-color: rgb(78, 75, 75);
-    height: 50px;
-    width: 82%;
-    cursor: pointer;
-}
-.question1:hover{
+
+/* .question1:hover{
     background-color: grey;
-}
+} */
 .que1-heading1{
     padding-top: 10px;
     padding-left: 10px;    
@@ -222,35 +217,46 @@
    display: block;
 }
 
-.que1-prg1{
-  display: none;
-  /* position: absolute; */
-  /* top: 100%; */
-  /* left: 0; */
-  /* width: 100%; */
-  /* background: lightblue; */
-  background-color: grey;
-  padding: 10px;
-  border: 1px solid #ccc;
-  /* border-radius: 30%; */
-  /* z-index: 2; */
-  /* opacity: 2; */
-  /* position: absolute; */
-  opacity: 1;
-  
 
+.question1 {
+    margin-left: 50px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: gray;
+    width: 82%;
+    cursor: pointer;
+    transition-property: height;
+   transition-duration: 2s;
+   transition-timing-function: linear;
+   transition-delay: 1s;
 }
-.question1:hover .que1-prg1{
-  display: block;
-  background-color: rgb(22, 3, 3) !important;
-  opacity: 1;
-} 
+.heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.que1-prg1 {
+    display: none;
+    background-color: grey;
+    padding: 10px;
+    border: 1px solid #ccc;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+}
+
+.container1:hover .que1-prg1 {
+    display: block;
+    background-color: rgb(22, 3, 3);
+    opacity: 1;
+    transition: all 2s ease;
+}
 
 
 .que1-heading2{
     padding-right: 10px;
     font-size: 38px;
     /* padding-bottom: 10px; */
+    
    
 }
 
